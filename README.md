@@ -13,6 +13,9 @@ Mis proyectos de bots, agentes de IA y automatización de procesos. Cada carpeta
 
 | Proyecto | Qué hace | Lenguaje |
 |---|---|---|
+| [lector-comprobantes](Automatizaciones/lector-comprobantes) | Pasa facturas y boletas a una tabla para Excel y marca errores de RUC, IGV, sumas y duplicados | Python |
+| [seguimiento-clientes](Automatizaciones/seguimiento-clientes) | Detecta a qué clientes toca escribirles y deja el mensaje listo para revisar en WhatsApp | Python |
+| [cobranzas](Automatizaciones/cobranzas) | Ordena las cuentas por cobrar según su antigüedad y prepara recordatorios, sin IA | Python |
 | [generador-sop](Automatizaciones/generador-sop) | Convierte notas informales en un manual de procedimiento (SOP) en borrador | Python |
 
 ## Agentes
@@ -28,10 +31,13 @@ Mis proyectos de bots, agentes de IA y automatización de procesos. Cada carpeta
 │   ├── bot-clientes/
 │   └── bot-manuales/
 ├── Automatizaciones/
-│   └── generador-sop/
+│   ├── cobranzas/
+│   ├── generador-sop/
+│   ├── lector-comprobantes/
+│   └── seguimiento-clientes/
 ├── Agentes/
 │   └── agente-seguridad-web/
 └── README.md
 ```
 
-La idea común: **el modelo propone, el código verifica y las decisiones importantes quedan en manos de una persona.** Los proyectos actuales usan modelos locales con [Ollama](https://ollama.com), sin claves de API. Los datos de ejemplo son ficticios.
+La idea común: **el modelo propone, el código verifica y las decisiones importantes quedan en manos de una persona.** Los proyectos con IA usan modelos locales con [Ollama](https://ollama.com), sin claves de API. Los datos de ejemplo son ficticios.

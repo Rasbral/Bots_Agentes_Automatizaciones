@@ -1,0 +1,7 @@
+cliente,documento,vencimiento,moneda,monto,pagado
+Comercial Ejemplo S.A.C.,F001-101,2026-12-31,PEN,2400.00,0
+Estudio Ficticio E.I.R.L.,F001-095,2026-12-18,PEN,3500.00,1000.00
+Tienda Modelo S.A.C.,F001-080,2026-11-15,PEN,1850.50,0
+Consultora Inventada S.A.C.,F001-062,2026-09-30,USD,900.00,0
+Comercial Ejemplo S.A.C.,F001-090,2026-12-05,PEN,2400.00,2400.00
+Tienda Modelo S.A.C.,F001-110,2027-01-25,PEN,1850.50,0

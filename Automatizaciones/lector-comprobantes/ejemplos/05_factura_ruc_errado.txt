@@ -1,0 +1,8 @@
+HOSTING DE PRUEBA S.A.C.
+R.U.C. 20000000002
+FACTURA ELECTRÓNICA E001-77
+Fecha: 2026-12-20    Moneda: DÓLARES AMERICANOS
+Plan anual de alojamiento web
+Valor venta US$ 100.00
+IGV         US$ 18.00
+Total       US$ 118.00

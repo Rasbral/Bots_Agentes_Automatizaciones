@@ -1,0 +1,5 @@
+Cliente: INMOBILIARIA DE EJEMPLO S.A.C.  RUC 20000000010
+Proveedor: IMPRENTA FICTICIA S.R.L.  RUC 20000000036
+FACTURA F003-88    Emitida el 15 de diciembre de 2026
+500 volantes a color
+Subtotal: S/ 400.00    IGV: S/ 72.00    Total: S/ 492.00

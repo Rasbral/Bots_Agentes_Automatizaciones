@@ -1,0 +1,3 @@
+Reenvío la factura del mes, por si no llegó:
+Factura F001-00000231 / Limpieza Modelo S.A.C. / RUC 20000000001
+Emisión 03/12/2026. Gravada 1200.00, IGV 216.00, total 1416.00 soles
