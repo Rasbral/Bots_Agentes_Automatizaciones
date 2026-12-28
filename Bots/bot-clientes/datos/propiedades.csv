@@ -1,0 +1,11 @@
+codigo,operacion,tipo,distrito,dormitorios,area_m2,precio
+P-101,alquiler,departamento,San Isidro,2,78,3400
+P-102,alquiler,departamento,San Isidro,3,120,5200
+P-103,alquiler,departamento,Miraflores,1,48,2600
+P-104,alquiler,departamento,Miraflores,2,75,3900
+P-105,alquiler,departamento,Jesús María,2,68,2300
+P-106,alquiler,departamento,Magdalena del Mar,3,95,3100
+P-107,venta,departamento,San Isidro,3,135,1150000
+P-108,venta,departamento,Jesús María,3,88,560000
+P-109,venta,casa,Santiago de Surco,4,240,1480000
+P-110,venta,departamento,Magdalena del Mar,2,70,455000
