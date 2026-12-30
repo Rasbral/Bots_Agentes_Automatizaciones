@@ -2,6 +2,8 @@
 
 Agenda citas para una barbería ficticia. Un modelo local en [Ollama](https://ollama.com) entiende el mensaje y el código decide qué horarios están libres y guarda la cita.
 
+<img src="demo.gif" alt="Reserva de una cita con botones en Telegram" width="300">
+
 ## Uso
 
 Requiere Python 3.8 o superior y Ollama. No instala librerías.
