@@ -8,6 +8,7 @@ Mis proyectos de bots, agentes de IA y automatización de procesos. Cada carpeta
 |---|---|---|
 | [bot-clientes](Bots/bot-clientes) | Responde consultas inmobiliarias con un catálogo; una persona aprueba cada respuesta | Python |
 | [bot-manuales](Bots/bot-manuales) | Responde preguntas del equipo usando solo los manuales internos y cita la fuente | Python |
+| [bot-citas](Bots/bot-citas) | Agenda citas por Telegram; el código controla los horarios para no duplicarlos | Python |
 
 ## Automatizaciones
 
@@ -28,6 +29,7 @@ Mis proyectos de bots, agentes de IA y automatización de procesos. Cada carpeta
 
 ```text
 ├── Bots/
+│   ├── bot-citas/
 │   ├── bot-clientes/
 │   └── bot-manuales/
 ├── Automatizaciones/
